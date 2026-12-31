@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DAHER REMIND</string>
+    <string name="notification_channel">تنبيهات التذكير</string>
+    <string name="notification_channel_description">تنبيهات المهام المجدولة</string>
+    <string name="reminder_due">حان موعد التذكير</string>
+    <string name="complete">تم الإنجاز</string>
+    <string name="snooze_5">تأجيل 5 دقائق</string>
+    <string name="stop_sound">إيقاف الصوت</string>
+</resources>

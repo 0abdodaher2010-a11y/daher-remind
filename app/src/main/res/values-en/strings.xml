@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DAHER REMIND</string>
+    <string name="notification_channel">Reminders</string>
+    <string name="notification_channel_description">Scheduled task alerts</string>
+    <string name="reminder_due">Your reminder is due</string>
+    <string name="complete">Done</string>
+    <string name="snooze_5">Snooze 5 min</string>
+    <string name="stop_sound">Stop sound</string>
+</resources>
