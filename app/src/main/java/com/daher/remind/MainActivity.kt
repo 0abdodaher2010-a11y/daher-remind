@@ -1,6 +1,7 @@
 package com.daher.remind
 
 import android.Manifest
+import android.app.Activity
 import android.app.DatePickerDialog
 import android.app.TimePickerDialog
 import android.content.Intent
@@ -173,6 +174,7 @@ private fun DaherTheme(dark: Boolean, content: @Composable () -> Unit) {
     MaterialTheme(colorScheme = colors, content = content)
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ReminderHome(
     reminders: List<Reminder>,
@@ -444,8 +446,8 @@ private fun ReminderEditor(
     var soundUri by remember { mutableStateOf(initial?.soundUri.orEmpty()) }
     var error by remember { mutableStateOf(false) }
     val ringtonePicker = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-        if (result.resultCode == ComponentActivity.RESULT_OK) {
-            soundUri = result.data?.getParcelableExtra(RingtoneManager.EXTRA_RINGTONE_PICKED_URI)?.toString().orEmpty()
+        if (result.resultCode == Activity.RESULT_OK) {
+            soundUri = result.data?.getParcelableExtra<Uri>(RingtoneManager.EXTRA_RINGTONE_PICKED_URI)?.toString().orEmpty()
         }
     }
     val calendar = Calendar.getInstance().apply { timeInMillis = whenMillis }
