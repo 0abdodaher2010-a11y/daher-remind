@@ -10,8 +10,9 @@
     <application
         android:name=".RemindApplication"
         android:allowBackup="true"
-        android:icon="@drawable/ic_daher"
+        android:icon="@mipmap/ic_launcher"
         android:label="DAHER REMIND"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.DaherRemind">
         <activity
